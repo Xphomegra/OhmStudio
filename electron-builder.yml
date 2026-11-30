@@ -1,15 +1,23 @@
 appId: com.ohmstudio.circuit
 productName: OhmStudio
+executableName: ohmstudio
 directories:
   output: release
 files:
   - dist/**/*
   - electron/main.cjs
+  - build/icon.png
   - package.json
 extraMetadata:
   main: electron/main.cjs
 linux:
+  icon: build/icon.png
   target:
     - AppImage
   category: Engineering;Electronics;Graphics
   synopsis: Electrical circuit diagram editor with SVG and PNG export
+  desktop:
+    entry:
+      Name: OhmStudio
+      Comment: Electrical circuit diagram editor with SVG and PNG export
+      StartupWMClass: ohmstudio

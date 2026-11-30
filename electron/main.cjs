@@ -1,13 +1,20 @@
 const { app, BrowserWindow, shell } = require('electron');
 const path = require('path');
 
+app.setName('OhmStudio');
+if (process.platform === 'linux' && typeof app.setDesktopName === 'function') {
+  app.setDesktopName('ohmstudio.desktop');
+}
+
 function createWindow() {
+  const iconPath = path.join(__dirname, '..', 'build', 'icon.png');
   const win = new BrowserWindow({
     width: 1440,
     height: 900,
     minWidth: 1024,
     minHeight: 680,
     title: 'OhmStudio — Circuit Diagram Studio',
+    icon: iconPath,
     autoHideMenuBar: true,
     webPreferences: {
       nodeIntegration: false,
