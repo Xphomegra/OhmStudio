@@ -1,0 +1,6 @@
+{
+  "name": "TraceDraft",
+  "description": "Precision electrical circuit diagram editor with an extensive component symbol library and SVG/PNG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
